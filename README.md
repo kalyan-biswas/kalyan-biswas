@@ -1,5 +1,5 @@
 ### Hi there! 👋
 
-🛠️ **Interests:** Software Development | Linux & Self-Hosting | Open Source Enthusiast
+🛠️ **Interests:** Full-Stack Development | Linux & DevOps | Open Source Enthusiast
 
 📧 **Contact:** [kalyan@biswas.dev](mailto:kalyan@biswas.dev)
