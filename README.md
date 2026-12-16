@@ -1,5 +1,13 @@
-### Hi there! 👋
+# Hey, I'm Kalyan 👋
 
-🛠️ **Interests:** Full-Stack Development | Linux & DevOps | Open Source Enthusiast
+I'm a Computer Science student from Bangladesh interested in software development and technology.
 
-📧 **Contact:** [kalyan@biswas.dev](mailto:kalyan@biswas.dev)
+- 🌱 Currently learning JavaScript and Python
+- 💻 Interested in full-stack development and DevOps
+- 🛠️ Learning by building things
+
+### 📫 Contact
+- Email: kalyan@biswas.dev
+- LinkedIn: [Kalyan Biswas](https://linkedin.com/in/kalyan-biswas)
+
+Always curious, always learning.
